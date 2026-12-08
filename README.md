@@ -1,1 +1,2 @@
 # abagaildeweese90.github.io
+I decided with Path A when creating my website. I only used Ai to help me create the display: grid aspect because I had fogotten since class, but I intergrated what it gave me into the preexisting css. I already stated I used the display: grid to change my header and make that look sleeker. And on the hompage I added a crashcourse video about linguistics. Getting the video is the only thing I had difficulty with because it didn't display in VScode but I got it to work in google.
