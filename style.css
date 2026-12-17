@@ -123,6 +123,12 @@ footer {
   padding: 20px;
 }
 
-
+.chart {
+  display: block;
+  width: 100%;
+  max-width: 500px;   /* lower this to make them smaller */
+  height: auto;       /* keeps the proportions */
+  margin: 1.5rem auto; /* centers them */
+}
 
 
