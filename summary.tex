@@ -1,0 +1,47 @@
+\documentclass[12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}   % for \includegraphics
+\usepackage{hyperref}   % for \href
+
+% ---------- Title block ----------
+\title{Passive and Active Voice in \textit{Hamlet}}
+\author{Abagail DeWeese}
+\date{\today} % or a fixed date, e.g. December 11, 2026
+
+\begin{document}
+
+\maketitle
+
+% ---------- Abstract (3--5 sentences) ----------
+\begin{abstract}
+This project analyzes the text of \textit{Hamlet} using Python, spaCy, and PassivePy to identify how often Ophelia speaks in passive voice. I did this by creating a data frame that split each line into a row and then had PassivePy analyze whether a line was passive or not. My hypothesis was that Ophelia would speak passively a statistically significant amount as a reflection of her societal role throughout the play. This was found to be incorrect because it was identified that there Ophelia only spoke in active voice and did not speak passively throughout the play.
+\end{abstract}
+
+% ---------- 1. Introduction ----------
+\section{Introduction}
+Throughout Shakespeare's extensive catalog, the play write creates thorough and in depth references and world building within his dialogue and stage direction. I wanted to test how far his forethought went when it came to the creation of his plays. Specifically whether Shakespeare's linguistic choices are a reflection of narrative intention or are merely a byproduct of place and cohesion. More simply, did Shakespeare have narrative intention for his linguistic choices or did they just sound good? This led me to the question, \href{https://abagaildeweese90-rgb.github.io/abagaildeweese90.github.io/research.html}{How often do the characters in Hamlet speak in passive Vs. active voice?}.
+
+% ---------- 2. Data and Methods ----------
+\section{Data and Methods}
+The dataset I will be using is William Shakespeare's 'Hamlet', edited by Charles Kean (Project Gutenberg, 1859). The text was then organized into a dataframe with columns for scene, speaker, lines, and voice. I used then used PassivePy to evaluate whether each line used passive or active voice.
+
+% ---------- 3. Results ----------
+\section{Results}
+
+Figure~\ref{fig:passive-active} shows the number of passive and active lines for each character.The results of this research show that Ophelia solely speaks in active voice throughout Hamlet. The data indicates that the entire play is primarily in active voice and that Opheilas Passive lines are statsitcally insignifacant.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\textwidth]{abagaildeweese90.github.io/hamlet_voice_chart.png}
+  \caption{Passive and active lines per character in \textit{Hamlet}.}
+  \label{fig:passive-active}
+\end{figure}
+
+% ---------- 4. Discussion ----------
+\section{Discussion}
+This was against my initial prediction but makes sense when analyzing the data overall. I feel the most interesting part is that Gertrude, the only other female character, also only spoke in active voice compared to most of the male characters. This makes me wonder if there still was some intention behind these result but I still doubt do to the difficulty. This result doesn't account for the fact that the version of hamlet this is based on is not a typical translation and the results may be skewed. It also doesn't account for how language may have changed from the 1500's to the 1800's to now. I would be interested in doing further research with a better translation and possibly analyzing more characters and what context the lines are spoken within.
+
+
+\end{document}
